@@ -58,6 +58,7 @@
 | **Gemini** | Free | Multimodal, Google integration | [gemini.google.com](https://gemini.google.com) |
 | **Perplexity** | 5 Pro/day | Research, citations | [perplexity.ai](https://perplexity.ai) |
 | **NotebookLM** | Free | Document analysis | [notebooklm.google](https://notebooklm.google) |
+| **Sofia** | 4 posts per network/month | Drafting social captions from photos in WhatsApp | [sofia-post.com](https://www.sofia-post.com/en) |
 
 ### Image Generation
 | Tool | Free Tier | Best For | Link |
